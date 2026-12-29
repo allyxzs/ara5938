@@ -1,0 +1,10 @@
+name: ara5938
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Machines & Tools Guide — Guide to safety with farm machines (ARA 5938, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5938:
+    main: src/main.cr
